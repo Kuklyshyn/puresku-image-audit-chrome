@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PureSKU Image & Alt-Text Auditor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>PureSKU Image Audit</span>
+      </div>
+      <span id="pageHost" class="host"></span>
+    </header>
+
+    <section class="stats" id="stats">
+      <div class="stat">
+        <span class="label">Images</span>
+        <strong id="statTotal">0</strong>
+      </div>
+      <div class="stat">
+        <span class="label">Missing Alt</span>
+        <strong id="statAlt" class="warn">0</strong>
+      </div>
+      <div class="stat">
+        <span class="label">Not WebP</span>
+        <strong id="statFormat">0</strong>
+      </div>
+      <div class="stat">
+        <span class="label">Heavy &gt;250KB</span>
+        <strong id="statHeavy">0</strong>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="btnHighlight" class="btn primary" type="button">Highlight missing alt</button>
+      <button id="btnCsv" class="btn" type="button">Copy CSV</button>
+    </div>
+
+    <div id="status" class="status">Scanning active tab...</div>
+    <ul id="list" class="list"></ul>
+
+    <footer class="footer">
+      <span>Free tools:</span>
+      <a href="https://puresku.com/tools/image-compressor" target="_blank" rel="noopener">WebP Compressor</a>
+      <span>·</span>
+      <a href="https://puresku.com/tools/batch-rename-images" target="_blank" rel="noopener">Batch Rename</a>
+      <span>·</span>
+      <a href="https://puresku.com/studio/audit" target="_blank" rel="noopener">Full Store Audit</a>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
